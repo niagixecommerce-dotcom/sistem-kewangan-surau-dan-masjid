@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: e-kewangan-masjid
+    runtime: docker
+    plan: free
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "3000"
+      - key: DATA_DIR
+        value: /app/data
+      - key: UPLOADS_DIR
+        value: /app/uploads
+      - key: JWT_SECRET
+        generateValue: true

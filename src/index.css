@@ -1,0 +1,193 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-deep: #052224;
+    --bg-panel: #093235;
+    --bg-card: #0c3d40;
+    --gold-light: #f3d999;
+    --gold-main: #d4af57;
+    --gold-dark: #a67f31;
+    --cream-text: #f5f1e6;
+    --mist-text: #9ebcb9;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #052224;
+    color: #f5f1e6;
+  }
+}
+
+/* Subtle Islamic 8-point geometric star pattern watermark */
+.islamic-bg {
+  background-color: #052224;
+  background-image:
+    radial-gradient(ellipse at 20% 0%, rgba(212, 175, 87, 0.13) 0%, transparent 50%),
+    radial-gradient(ellipse at 85% 15%, rgba(20, 118, 112, 0.28) 0%, transparent 55%),
+    radial-gradient(ellipse at 50% 100%, rgba(12, 74, 72, 0.35) 0%, transparent 60%),
+    url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23d4af57' stroke-opacity='0.065' stroke-width='0.8'%3E%3Cpath d='M36 4 L44 20 L60 12 L52 28 L68 36 L52 44 L60 60 L44 52 L36 68 L28 52 L12 60 L20 44 L4 36 L20 28 L12 12 L28 20 Z'/%3E%3Ccircle cx='36' cy='36' r='10'/%3E%3C/g%3E%3C/svg%3E");
+  background-attachment: fixed;
+}
+
+.gold-card {
+  background: linear-gradient(155deg, rgba(13, 62, 65, 0.92) 0%, rgba(7, 40, 43, 0.96) 100%);
+  border: 1px solid rgba(212, 175, 87, 0.32);
+  box-shadow: 0 10px 30px rgba(0, 12, 14, 0.38), inset 0 1px 0 rgba(243, 217, 153, 0.14);
+}
+
+.gold-card-emerald {
+  background: linear-gradient(145deg, #21593c 0%, #15402b 55%, #0e2d1f 100%);
+  border: 1px solid rgba(226, 192, 114, 0.48);
+  box-shadow: 0 12px 28px rgba(0, 14, 10, 0.4), inset 0 1px 0 rgba(243, 217, 153, 0.25);
+}
+
+.gold-card-teal {
+  background: linear-gradient(145deg, #125861 0%, #0b4149 55%, #072e34 100%);
+  border: 1px solid rgba(226, 192, 114, 0.48);
+  box-shadow: 0 12px 28px rgba(0, 14, 16, 0.4), inset 0 1px 0 rgba(243, 217, 153, 0.25);
+}
+
+.gold-card-amber {
+  background: linear-gradient(145deg, #ab8339 0%, #876427 58%, #634719 100%);
+  border: 1px solid rgba(243, 217, 153, 0.65);
+  box-shadow: 0 12px 28px rgba(18, 12, 0, 0.42), inset 0 1px 0 rgba(255, 236, 179, 0.35);
+}
+
+.gold-card-ruby {
+  background: linear-gradient(145deg, #6b2630 0%, #4d1921 58%, #361016 100%);
+  border: 1px solid rgba(226, 192, 114, 0.45);
+  box-shadow: 0 12px 28px rgba(18, 4, 8, 0.42), inset 0 1px 0 rgba(243, 217, 153, 0.2);
+}
+
+.gold-btn {
+  background: linear-gradient(135deg, #e7c777 0%, #c99e42 55%, #ae812a 100%);
+  color: #052224;
+  border: 1px solid rgba(255, 238, 186, 0.65);
+  box-shadow: 0 6px 18px rgba(201, 158, 66, 0.28);
+}
+
+.gold-btn:hover {
+  background: linear-gradient(135deg, #f2d58b 0%, #d6ac4f 55%, #bc8e32 100%);
+}
+
+.gold-pill-btn {
+  background: rgba(6, 36, 38, 0.72);
+  color: #f3d999;
+  border: 1px solid rgba(212, 175, 87, 0.5);
+}
+
+.gold-pill-btn:hover {
+  background: rgba(212, 175, 87, 0.16);
+  border-color: rgba(243, 217, 153, 0.85);
+}
+
+.gold-input {
+  background-color: rgba(4, 28, 30, 0.78);
+  border: 1px solid rgba(212, 175, 87, 0.3);
+  color: #f5f1e6;
+}
+
+.gold-input::placeholder {
+  color: #789a98;
+}
+
+.gold-input:focus {
+  border-color: #e5c16c;
+  box-shadow: 0 0 0 3px rgba(212, 175, 87, 0.16);
+  outline: none;
+}
+
+.gold-input option {
+  background-color: #082e31;
+  color: #f5f1e6;
+}
+
+.text-gold-gradient {
+  background: linear-gradient(180deg, #fae7b2 0%, #dfba64 55%, #b98e35 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom dark gold scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(4, 26, 28, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 87, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 87, 0.6);
+}
+
+/* Print optimization for A4 Financial Report & Dashboard */
+@page {
+  size: A4 portrait;
+  margin: 12mm;
+}
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  html, body, .islamic-bg {
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #0f172a !important;
+    font-size: 11px !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .print-page-break {
+    break-before: page !important;
+    page-break-before: always !important;
+  }
+
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+  }
+
+  thead {
+    display: table-header-group !important;
+  }
+
+  tr {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+}
